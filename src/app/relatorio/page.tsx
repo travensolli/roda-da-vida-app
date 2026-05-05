@@ -18,7 +18,7 @@ export default function RelatórioPage() {
       (Object.values(scores).reduce((a, b) => a + b, 0) / 7) * 100
     ) / 100;
 
-    const text = `Meu Resultado da Roda da Vida\n\n${scoreText}\n\nScore Geral: ${average}/10\n\nAvalie seu equilíbrio em https://roda-da-vida.vercel.app`;
+    const text = `Meu Resultado da Roda da Vida\n\n${scoreText}\n\nScore Geral: ${average}/10\n\nAvalie seu equilíbrio em https://roda-da-vida-app.vercel.app`;
 
     navigator.clipboard.writeText(text).then(() => {
       alert("Resultado copiado! Você pode compartilhar agora.");
