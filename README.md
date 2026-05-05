@@ -1,36 +1,102 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🔄 Roda da Vida — Teste de Autoconhecimento
 
-## Getting Started
+Uma aplicação web interativa para avaliar seu equilíbrio pessoal nos 7 Pilares do Desenvolvimento Pessoal. Responda um breve teste e receba um relatório visual completo com análise e dicas personalizadas.
 
-First, run the development server:
+## ✨ Features (V0)
+
+- 🎯 **Teste Interativo:** Avalie sua situação em 7 áreas vitais usando sliders intuitivos (0-10)
+- 📊 **Gráfico Radar:** Visualização do seu equilíbrio pessoal em tempo real
+- 📈 **Score Geral:** Classificação com feedback motivacional
+- 💡 **Dicas Personalizadas:** Recomendações específicas por faixa de score para cada pilar
+- 📱 **Design Responsivo:** Experiência perfeita em desktop, tablet e mobile
+- 🎨 **Interface Moderna:** Gradientes, animações e tema claro/escuro
+
+## 🎮 Como Usar
+
+1. **Landing Page:** Conheça a aplicação
+2. **Teste:** Defina suas pontuações de 0 a 10 em cada pilar
+3. **Relatório:** Veja seu gráfico, score geral e análise detalhada por pilar
+
+## 🛠️ Tech Stack
+
+| Aspecto      | Tecnologia                          |
+| ------------ | ----------------------------------- |
+| **Framework** | Next.js 14 + TypeScript             |
+| **Estilo**    | Tailwind CSS                        |
+| **Gráficos**  | Recharts (Radar Chart)              |
+| **Estado**    | React Context API                   |
+| **Deploy**    | Vercel                              |
+
+## 🚀 Getting Started
+
+### Pré-requisitos
+
+- Node.js 18+
+- npm ou yarn
+
+### Instalação
+
+```bash
+git clone https://github.com/seu-usuario/roda-da-vida-app.git
+cd roda-da-vida-app
+npm install
+```
+
+### Desenvolvimento
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3003](http://localhost:3003) no navegador (ou a porta configurada).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build para Produção
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+## 📚 Os 7 Pilares
 
-To learn more about Next.js, take a look at the following resources:
+1. **🙏 Espiritualidade** — Conexão com propósito e valores pessoais
+2. **🧠 Mentalidade** — Mindset, aprendizado e desenvolvimento mental
+3. **❤️ Emocional** — Inteligência emocional e bem-estar mental
+4. **💪 Físico** — Saúde, exercício e energia vital
+5. **🤝 Relacionamentos** — Conexões significativas e relacionamentos
+6. **💼 Carreira** — Trabalho, propósito profissional e sucesso
+7. **💰 Financeiro** — Saúde financeira e segurança econômica
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📁 Estrutura do Projeto
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+├── app/
+│   ├── page.tsx              # Landing page
+│   ├── teste/page.tsx        # Página de teste com sliders
+│   ├── relatorio/page.tsx    # Página de relatório completo
+│   ├── layout.tsx            # Layout raiz com ScoresProvider
+│   └── globals.css           # Estilos globais
+├── components/
+│   ├── RodaRadar.tsx         # Gráfico radar Recharts
+│   ├── ScoreGeral.tsx        # Componente de score geral
+│   └── PillarCard.tsx        # Card individual do pilar
+├── data/
+│   ├── pillars.ts            # Definição dos 7 pilares
+│   └── feedback.ts           # Feedback estático (21 blocos)
+└── lib/
+    └── ScoresContext.tsx     # Context para gerenciar scores
+```
 
-## Deploy on Vercel
+## 🔮 Versões Futuras
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **V1:** Integração com Google Gemini para feedback gerado por IA
+- **V2:** Autenticação, banco de dados PostgreSQL, histórico de resultados, export PDF
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📝 Licença
+
+MIT
+
+## 👨‍💻 Desenvolvido com ❤️
+
+Para feedback e sugestões, abra uma issue ou contribua via pull request!
